@@ -278,8 +278,7 @@ h2 {
 }
 
 /* HALAMAN HOME CUG */
-/* ===== HALAMAN HOME ===== */
-.hero {
+.sambutan {
     min-height: 85vh;
     display: flex;
     flex-direction: column;
@@ -295,12 +294,12 @@ h2 {
     background-position: center;
 }
 
-.hero h1 {
+.sambutan h1 {
     font-size: 48px;
     margin: 0 0 12px;
 }
 
-.hero p {
+.sambutan p {
     font-size: 18px;
     max-width: 480px;
     margin: 0 0 28px;
