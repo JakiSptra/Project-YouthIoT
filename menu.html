@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warung Makan Khas Ngawi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">Warung Makan <span>Khas Ngawi</span></div>
+        <ul class="menu-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#bagian-keranjang">Keranjang</a></li>
+        </ul>
+    </nav>
+
+    <div class="konten">
+        <section class="bagian-menu">
+            <h2 id="daftar-makanan">Daftar Makanan</h2>
+            <div class="daftar-menu"></div>
+        </section>
+
+        <aside class="bagian-keranjang">
+            <h2 id="bagian-keranjang">Keranjang</h2>
+            <div id="keranjang"></div>
+            <div id="data-pemesan" class="hide">
+        <label for="nama-pemesan">Nama Pemesan</label>
+        <input type="text" id="nama-pemesan" placeholder="Masukkan Nama disini">
+        <label for="nomor-meja">Nomor Meja</label>
+        <input type="number" id="nomor-meja" placeholder="Masukkan Nomor meja" min="1">
+    </div>
+            <p id="total">Total: Rp0</p>
+            <button id="btn-pesan" class="hide" onclick="kirimPesanan()">Pesan Sekarang</button>
+        </aside>
+    </div>
+
+<div id="popup" class="popup hide">
+    <div class="popup-isi">
+        <div class="popup-ikon">✓</div>
+        <h3>Terima kasih telah memesan!</h3>
+        <p id="popup-teks">Mohon ditunggu.</p>
+        <button onclick="tutupPopup()">OK</button>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
